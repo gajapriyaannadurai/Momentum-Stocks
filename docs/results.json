@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28 01:37 IST",
+  "generated_at": "2026-12-01 05:41 IST",
   "for_labels": {
-    "daily": "27-11-2026"
+    "daily": "30-11-2026"
   },
   "daily": {
-    "for": "27-11-2026",
+    "for": "30-11-2026",
     "inside_cpr": {
       "bullish": [
         {
-          "sym": "DMART",
+          "sym": "DLF",
           "setup": "BULLISH",
           "score": 6,
           "width_pct": NaN,
@@ -21,57 +21,18 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.406%",
+          "f4_note": "5m tight 0.242%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 3486",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ADMART"
+          "f5_note": "1H perfect bull + above TC 780",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ADLF"
         }
       ],
-      "bearish": [
-        {
-          "sym": "KPITTECH",
-          "setup": "BEARISH",
-          "score": 6,
-          "width_pct": NaN,
-          "atr_ratio": null,
-          "pool": "inside",
-          "f1": 1,
-          "f1_note": "Inside (nan%)",
-          "f2": 1,
-          "f2_note": "limited ATR data",
-          "f3": 0,
-          "f3_note": "R1 gap nan | S1 gap nan",
-          "f4": 2,
-          "f4_note": "5m tight 0.345%",
-          "f5": 2,
-          "f5_note": "1H perfect bear + below TC 534",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AKPITTECH"
-        },
-        {
-          "sym": "AARTIIND",
-          "setup": "BEARISH",
-          "score": 6,
-          "width_pct": NaN,
-          "atr_ratio": null,
-          "pool": "inside",
-          "f1": 1,
-          "f1_note": "Inside (nan%)",
-          "f2": 1,
-          "f2_note": "limited ATR data",
-          "f3": 0,
-          "f3_note": "R1 gap nan | S1 gap nan",
-          "f4": 2,
-          "f4_note": "5m tight 0.147%",
-          "f5": 2,
-          "f5_note": "1H perfect bear + below TC 466",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AAARTIIND"
-        }
-      ]
+      "bearish": []
     },
     "narrow_cpr": {
       "bullish": [
         {
-          "sym": "RELIANCE",
+          "sym": "LICI",
           "setup": "BULLISH",
           "score": 7,
           "width_pct": NaN,
@@ -84,13 +45,13 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.152%",
+          "f4_note": "5m tight 0.112%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 1371",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ARELIANCE"
+          "f5_note": "1H perfect bull + above TC 409",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ALICI"
         },
         {
-          "sym": "HDFCBANK",
+          "sym": "NESTLEIND",
           "setup": "BULLISH",
           "score": 7,
           "width_pct": NaN,
@@ -103,13 +64,13 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.421%",
+          "f4_note": "5m tight 0.278%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 839",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AHDFCBANK"
+          "f5_note": "1H perfect bull + above TC 1315",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ANESTLEIND"
         },
         {
-          "sym": "SIEMENS",
+          "sym": "GRASIM",
           "setup": "BULLISH",
           "score": 7,
           "width_pct": NaN,
@@ -122,13 +83,13 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.130%",
+          "f4_note": "5m tight 0.161%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 3584",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ASIEMENS"
+          "f5_note": "1H perfect bull + above TC 3092",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AGRASIM"
         },
         {
-          "sym": "DLF",
+          "sym": "CIPLA",
           "setup": "BULLISH",
           "score": 7,
           "width_pct": NaN,
@@ -141,13 +102,13 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.113%",
+          "f4_note": "5m tight 0.476%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 780",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ADLF"
+          "f5_note": "1H perfect bull + above TC 1413",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ACIPLA"
         },
         {
-          "sym": "BAJAJHLDNG",
+          "sym": "UPL",
           "setup": "BULLISH",
           "score": 7,
           "width_pct": NaN,
@@ -160,13 +121,13 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.405%",
+          "f4_note": "5m tight 0.438%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 11576",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ABAJAJHLDNG"
+          "f5_note": "1H perfect bull + above TC 567",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AUPL"
         },
         {
-          "sym": "TIINDIA",
+          "sym": "PFC",
           "setup": "BULLISH",
           "score": 7,
           "width_pct": NaN,
@@ -179,13 +140,13 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.304%",
+          "f4_note": "5m tight 0.205%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 2229",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ATIINDIA"
+          "f5_note": "1H perfect bull + above TC 331",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3APFC"
         },
         {
-          "sym": "BALKRISIND",
+          "sym": "RECLTD",
           "setup": "BULLISH",
           "score": 7,
           "width_pct": NaN,
@@ -198,13 +159,13 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.199%",
+          "f4_note": "5m tight 0.331%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 2347",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ABALKRISIND"
+          "f5_note": "1H perfect bull + above TC 298",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ARECLTD"
         },
         {
-          "sym": "UBL",
+          "sym": "TORNTPHARM",
           "setup": "BULLISH",
           "score": 7,
           "width_pct": NaN,
@@ -217,13 +178,13 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.443%",
+          "f4_note": "5m tight 0.344%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 1240",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AUBL"
+          "f5_note": "1H perfect bull + above TC 4680",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ATORNTPHARM"
         },
         {
-          "sym": "LINDEINDIA",
+          "sym": "COLPAL",
           "setup": "BULLISH",
           "score": 7,
           "width_pct": NaN,
@@ -236,13 +197,13 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.217%",
+          "f4_note": "5m tight 0.456%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 6775",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ALINDEINDIA"
+          "f5_note": "1H perfect bull + above TC 1751",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ACOLPAL"
         },
         {
-          "sym": "GLAND",
+          "sym": "BIOCON",
           "setup": "BULLISH",
           "score": 7,
           "width_pct": NaN,
@@ -255,15 +216,110 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.453%",
+          "f4_note": "5m tight 0.328%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 3328",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AGLAND"
+          "f5_note": "1H perfect bull + above TC 364",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ABIOCON"
+        },
+        {
+          "sym": "BANKINDIA",
+          "setup": "BULLISH",
+          "score": 7,
+          "width_pct": NaN,
+          "atr_ratio": null,
+          "pool": "narrow",
+          "f1": 2,
+          "f1_note": "Narrow CPR (nan%)",
+          "f2": 1,
+          "f2_note": "limited ATR data",
+          "f3": 0,
+          "f3_note": "R1 gap nan | S1 gap nan",
+          "f4": 2,
+          "f4_note": "5m tight 0.498%",
+          "f5": 2,
+          "f5_note": "1H perfect bull + above TC 163",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ABANKINDIA"
+        },
+        {
+          "sym": "AUROPHARMA",
+          "setup": "BULLISH",
+          "score": 7,
+          "width_pct": NaN,
+          "atr_ratio": null,
+          "pool": "narrow",
+          "f1": 2,
+          "f1_note": "Narrow CPR (nan%)",
+          "f2": 1,
+          "f2_note": "limited ATR data",
+          "f3": 0,
+          "f3_note": "R1 gap nan | S1 gap nan",
+          "f4": 2,
+          "f4_note": "5m tight 0.307%",
+          "f5": 2,
+          "f5_note": "1H perfect bull + above TC 1814",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AAUROPHARMA"
+        },
+        {
+          "sym": "LAURUSLABS",
+          "setup": "BULLISH",
+          "score": 7,
+          "width_pct": NaN,
+          "atr_ratio": null,
+          "pool": "narrow",
+          "f1": 2,
+          "f1_note": "Narrow CPR (nan%)",
+          "f2": 1,
+          "f2_note": "limited ATR data",
+          "f3": 0,
+          "f3_note": "R1 gap nan | S1 gap nan",
+          "f4": 2,
+          "f4_note": "5m tight 0.288%",
+          "f5": 2,
+          "f5_note": "1H perfect bull + above TC 2314",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ALAURUSLABS"
+        },
+        {
+          "sym": "BSE",
+          "setup": "BULLISH",
+          "score": 7,
+          "width_pct": NaN,
+          "atr_ratio": null,
+          "pool": "narrow",
+          "f1": 2,
+          "f1_note": "Narrow CPR (nan%)",
+          "f2": 1,
+          "f2_note": "limited ATR data",
+          "f3": 0,
+          "f3_note": "R1 gap nan | S1 gap nan",
+          "f4": 2,
+          "f4_note": "5m tight 0.280%",
+          "f5": 2,
+          "f5_note": "1H perfect bull + above TC 3849",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ABSE"
+        },
+        {
+          "sym": "KAJARIACER",
+          "setup": "BULLISH",
+          "score": 7,
+          "width_pct": NaN,
+          "atr_ratio": null,
+          "pool": "narrow",
+          "f1": 2,
+          "f1_note": "Narrow CPR (nan%)",
+          "f2": 1,
+          "f2_note": "limited ATR data",
+          "f3": 0,
+          "f3_note": "R1 gap nan | S1 gap nan",
+          "f4": 2,
+          "f4_note": "5m tight 0.334%",
+          "f5": 2,
+          "f5_note": "1H perfect bull + above TC 1196",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AKAJARIACER"
         }
       ],
       "bearish": [
         {
-          "sym": "OFSS",
+          "sym": "INDUSTOWER",
           "setup": "BEARISH",
           "score": 7,
           "width_pct": NaN,
@@ -276,29 +332,10 @@
           "f3": 0,
           "f3_note": "R1 gap nan | S1 gap nan",
           "f4": 2,
-          "f4_note": "5m tight 0.134%",
+          "f4_note": "5m tight 0.317%",
           "f5": 2,
-          "f5_note": "1H perfect bear + below TC 9828",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AOFSS"
-        },
-        {
-          "sym": "HONAUT",
-          "setup": "BEARISH",
-          "score": 7,
-          "width_pct": NaN,
-          "atr_ratio": null,
-          "pool": "narrow",
-          "f1": 2,
-          "f1_note": "Narrow CPR (nan%)",
-          "f2": 1,
-          "f2_note": "limited ATR data",
-          "f3": 0,
-          "f3_note": "R1 gap nan | S1 gap nan",
-          "f4": 2,
-          "f4_note": "5m tight 0.188%",
-          "f5": 2,
-          "f5_note": "1H perfect bear + below TC 30287",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AHONAUT"
+          "f5_note": "1H perfect bear + below TC 392",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AINDUSTOWER"
         }
       ]
     },
