@@ -1,111 +1,93 @@
 {
-  "generated_at": "2026-12-02 14:45 IST",
+  "generated_at": "2026-12-03 19:09 IST",
   "for_labels": {
-    "daily": "03-12-2026"
+    "daily": "04-12-2026"
   },
   "daily": {
-    "for": "03-12-2026",
+    "for": "04-12-2026",
     "inside_cpr": {
       "bullish": [
         {
-          "sym": "BIOCON",
+          "sym": "LAURUSLABS",
           "setup": "BULLISH",
           "score": 7,
-          "width_pct": 0.82,
-          "atr_ratio": null,
-          "pool": "inside",
-          "f1": 1,
-          "f1_note": "Inside (0.820%)",
-          "f2": 1,
-          "f2_note": "limited ATR data",
-          "f3": 1,
-          "f3_note": "R1 gap 1.8 | S1 gap 5.2",
-          "f4": 2,
-          "f4_note": "5m tight 0.483%",
-          "f5": 2,
-          "f5_note": "1H perfect bull + above TC 362",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ABIOCON"
-        },
-        {
-          "sym": "INDHOTEL",
-          "setup": "BULLISH",
-          "score": 6,
-          "width_pct": 0.025,
+          "width_pct": 0.093,
           "atr_ratio": null,
           "pool": "inside",
           "f1": 2,
-          "f1_note": "Inside+ Narrow (0.025%)",
+          "f1_note": "Inside+ Narrow (0.093%)",
           "f2": 1,
           "f2_note": "limited ATR data",
           "f3": 0,
-          "f3_note": "R1 gap 7.3 | S1 gap 7.3",
-          "f4": 1,
-          "f4_note": "5m mild 0.761%",
-          "f5": 2,
-          "f5_note": "1H perfect bull + above TC 902",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AINDHOTEL"
-        },
-        {
-          "sym": "POLICYBZR",
-          "setup": "BULLISH",
-          "score": 6,
-          "width_pct": 0.526,
-          "atr_ratio": null,
-          "pool": "inside",
-          "f1": 1,
-          "f1_note": "Inside (0.526%)",
-          "f2": 1,
-          "f2_note": "limited ATR data",
-          "f3": 0,
-          "f3_note": "R1 gap 19.6 | S1 gap 17.8",
+          "f3_note": "R1 gap 21.5 | S1 gap 19.2",
           "f4": 2,
-          "f4_note": "5m tight 0.435%",
+          "f4_note": "5m tight 0.079%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 1165",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3APOLICYBZR"
+          "f5_note": "1H perfect bull + above TC 2473",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ALAURUSLABS"
         },
         {
-          "sym": "ESCORTS",
+          "sym": "HFCL",
           "setup": "BULLISH",
           "score": 6,
-          "width_pct": 0.959,
+          "width_pct": 0.095,
           "atr_ratio": null,
           "pool": "inside",
-          "f1": 1,
-          "f1_note": "Inside (0.959%)",
+          "f1": 2,
+          "f1_note": "Inside+ Narrow (0.095%)",
           "f2": 1,
           "f2_note": "limited ATR data",
-          "f3": 1,
-          "f3_note": "R1 gap 28.4 | S1 gap 48.6",
-          "f4": 1,
-          "f4_note": "5m mild 0.727%",
-          "f5": 2,
-          "f5_note": "1H perfect bull + above TC 2550",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AESCORTS"
+          "f3": 0,
+          "f3_note": "R1 gap 2.2 | S1 gap 2.0",
+          "f4": 2,
+          "f4_note": "5m tight 0.110%",
+          "f5": 1,
+          "f5_note": "1H good bull + above TC 172",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AHFCL"
         }
       ],
-      "bearish": []
+      "bearish": [
+        {
+          "sym": "MARUTI",
+          "setup": "BEARISH",
+          "score": 6,
+          "width_pct": 0.047,
+          "atr_ratio": null,
+          "pool": "inside",
+          "f1": 2,
+          "f1_note": "Inside+ Narrow (0.047%)",
+          "f2": 1,
+          "f2_note": "limited ATR data",
+          "f3": 0,
+          "f3_note": "R1 gap 125.5 | S1 gap 119.2",
+          "f4": 2,
+          "f4_note": "5m tight 0.253%",
+          "f5": 1,
+          "f5_note": "1H good bear + below TC 14016",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AMARUTI"
+        }
+      ]
     },
     "narrow_cpr": {
       "bullish": [
         {
-          "sym": "NYKAA",
+          "sym": "BHARATFORG",
           "setup": "BULLISH",
           "score": 7,
-          "width_pct": 0.009,
+          "width_pct": 0.091,
           "atr_ratio": null,
           "pool": "narrow",
           "f1": 2,
-          "f1_note": "Narrow CPR (0.009%)",
+          "f1_note": "Narrow CPR (0.091%)",
           "f2": 1,
           "f2_note": "limited ATR data",
-          "f3": 0,
-          "f3_note": "R1 gap 3.2 | S1 gap 3.2",
-          "f4": 2,
-          "f4_note": "5m tight 0.401%",
+          "f3": 1,
+          "f3_note": "R1 gap 28.5 | S1 gap 26.8",
+          "f4": 1,
+          "f4_note": "5m mild 0.770%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 359",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ANYKAA"
+          "f5_note": "1H perfect bull + above TC 1762",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ABHARATFORG"
         }
       ],
       "bearish": []
