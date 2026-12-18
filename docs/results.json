@@ -1,135 +1,168 @@
 {
-  "generated_at": "2026-12-17 22:46 IST",
+  "generated_at": "2026-12-18 22:21 IST",
   "for_labels": {
-    "daily": "18-12-2026"
+    "daily": "21-12-2026",
+    "weekly": "21-Dec to 25-Dec-2026"
   },
   "daily": {
-    "for": "18-12-2026",
+    "for": "21-12-2026",
     "inside_cpr": {
-      "bullish": [
-        {
-          "sym": "CIPLA",
-          "setup": "BULLISH",
-          "score": 7,
-          "width_pct": 0.132,
-          "atr_ratio": null,
-          "pool": "inside",
-          "f1": 2,
-          "f1_note": "Inside+ Narrow (0.132%)",
-          "f2": 1,
-          "f2_note": "limited ATR data",
-          "f3": 0,
-          "f3_note": "R1 gap 14.3 | S1 gap 12.3",
-          "f4": 2,
-          "f4_note": "5m tight 0.416%",
-          "f5": 2,
-          "f5_note": "1H perfect bull + above TC 1495",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ACIPLA"
-        }
-      ],
+      "bullish": [],
       "bearish": [
         {
-          "sym": "ONGC",
+          "sym": "SBICARD",
           "setup": "BEARISH",
-          "score": 6,
-          "width_pct": 0.079,
+          "score": 7,
+          "width_pct": 0.122,
           "atr_ratio": null,
           "pool": "inside",
           "f1": 2,
-          "f1_note": "Inside+ Narrow (0.079%)",
+          "f1_note": "Inside+ Narrow (0.122%)",
           "f2": 1,
           "f2_note": "limited ATR data",
           "f3": 0,
-          "f3_note": "R1 gap 1.0 | S1 gap 0.9",
-          "f4": 1,
-          "f4_note": "5m mild 0.812%",
+          "f3_note": "R1 gap 3.8 | S1 gap 3.1",
+          "f4": 2,
+          "f4_note": "5m tight 0.152%",
           "f5": 2,
-          "f5_note": "1H perfect bear + below TC 222",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AONGC"
+          "f5_note": "1H perfect bear + below TC 562",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ASBICARD"
         },
         {
-          "sym": "TIINDIA",
+          "sym": "IGL",
           "setup": "BEARISH",
           "score": 6,
-          "width_pct": 0.104,
+          "width_pct": 0.144,
           "atr_ratio": null,
           "pool": "inside",
           "f1": 2,
-          "f1_note": "Inside+ Narrow (0.104%)",
+          "f1_note": "Inside+ Narrow (0.144%)",
           "f2": 1,
           "f2_note": "limited ATR data",
           "f3": 0,
-          "f3_note": "R1 gap 22.8 | S1 gap 25.0",
-          "f4": 1,
-          "f4_note": "5m mild 0.519%",
-          "f5": 2,
-          "f5_note": "1H perfect bear + below TC 2209",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ATIINDIA"
+          "f3_note": "R1 gap 0.8 | S1 gap 1.0",
+          "f4": 2,
+          "f4_note": "5m tight 0.151%",
+          "f5": 1,
+          "f5_note": "1H good bear + below TC 150",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AIGL"
         }
       ]
     },
     "narrow_cpr": {
       "bullish": [
         {
-          "sym": "KOTAKBANK",
+          "sym": "LT",
           "setup": "BULLISH",
           "score": 7,
-          "width_pct": 0.032,
+          "width_pct": 0.043,
           "atr_ratio": null,
           "pool": "narrow",
           "f1": 2,
-          "f1_note": "Narrow CPR (0.032%)",
+          "f1_note": "Narrow CPR (0.043%)",
           "f2": 1,
           "f2_note": "limited ATR data",
-          "f3": 0,
-          "f3_note": "R1 gap 3.9 | S1 gap 3.7",
-          "f4": 2,
-          "f4_note": "5m tight 0.339%",
+          "f3": 1,
+          "f3_note": "R1 gap 36.5 | S1 gap 34.6",
+          "f4": 1,
+          "f4_note": "5m mild 0.770%",
           "f5": 2,
-          "f5_note": "1H perfect bull + above TC 519",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AKOTAKBANK"
+          "f5_note": "1H perfect bull + above TC 4158",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ALT"
+        },
+        {
+          "sym": "APOLLOHOSP",
+          "setup": "BULLISH",
+          "score": 7,
+          "width_pct": 0.035,
+          "atr_ratio": null,
+          "pool": "narrow",
+          "f1": 2,
+          "f1_note": "Narrow CPR (0.035%)",
+          "f2": 1,
+          "f2_note": "limited ATR data",
+          "f3": 1,
+          "f3_note": "R1 gap 97.0 | S1 gap 93.7",
+          "f4": 1,
+          "f4_note": "5m mild 0.757%",
+          "f5": 2,
+          "f5_note": "1H perfect bull + above TC 9349",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AAPOLLOHOSP"
         }
       ],
       "bearish": [
         {
-          "sym": "UNITDSPR",
+          "sym": "HAVELLS",
           "setup": "BEARISH",
           "score": 7,
-          "width_pct": 0.059,
+          "width_pct": 0.093,
           "atr_ratio": null,
           "pool": "narrow",
           "f1": 2,
-          "f1_note": "Narrow CPR (0.059%)",
+          "f1_note": "Narrow CPR (0.093%)",
           "f2": 1,
           "f2_note": "limited ATR data",
-          "f3": 0,
-          "f3_note": "R1 gap 12.7 | S1 gap 13.5",
-          "f4": 2,
-          "f4_note": "5m tight 0.472%",
+          "f3": 1,
+          "f3_note": "R1 gap 11.1 | S1 gap 12.1",
+          "f4": 1,
+          "f4_note": "5m mild 0.613%",
           "f5": 2,
-          "f5_note": "1H perfect bear + below TC 1456",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AUNITDSPR"
+          "f5_note": "1H perfect bear + below TC 1099",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AHAVELLS"
         },
         {
-          "sym": "NMDC",
+          "sym": "FEDERALBNK",
           "setup": "BEARISH",
           "score": 7,
-          "width_pct": 0.061,
+          "width_pct": 0.0,
           "atr_ratio": null,
           "pool": "narrow",
           "f1": 2,
-          "f1_note": "Narrow CPR (0.061%)",
+          "f1_note": "Narrow CPR (0.000%)",
+          "f2": 1,
+          "f2_note": "limited ATR data",
+          "f3": 1,
+          "f3_note": "R1 gap 5.2 | S1 gap 5.2",
+          "f4": 1,
+          "f4_note": "5m mild 0.831%",
+          "f5": 2,
+          "f5_note": "1H perfect bear + below TC 350",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AFEDERALBNK"
+        }
+      ]
+    },
+    "min_score_inside": 6,
+    "min_score_narrow": 7
+  },
+  "weekly": {
+    "for": "21-Dec to 25-Dec-2026",
+    "inside_cpr": {
+      "bullish": [],
+      "bearish": [
+        {
+          "sym": "THERMAX",
+          "setup": "BEARISH",
+          "score": 7,
+          "width_pct": 0.278,
+          "atr_ratio": null,
+          "pool": "inside",
+          "f1": 2,
+          "f1_note": "Inside+ Narrow (0.278%)",
           "f2": 1,
           "f2_note": "limited ATR data",
           "f3": 0,
-          "f3_note": "R1 gap 0.3 | S1 gap 0.4",
+          "f3_note": "R1 gap 24.2 | S1 gap 29.8",
           "f4": 2,
-          "f4_note": "5m tight 0.464%",
+          "f4_note": "1H tight 1.228%",
           "f5": 2,
-          "f5_note": "1H perfect bear + below TC 67",
-          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ANMDC"
+          "f5_note": "Daily perfect bear + below mid 2926",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3ATHERMAX"
         }
       ]
+    },
+    "narrow_cpr": {
+      "bullish": [],
+      "bearish": []
     },
     "min_score_inside": 6,
     "min_score_narrow": 7
