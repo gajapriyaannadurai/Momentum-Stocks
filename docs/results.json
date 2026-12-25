@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-24 23:21 IST",
+  "generated_at": "2026-12-25 23:23 IST",
   "for_labels": {
-    "daily": "28-12-2026"
+    "daily": "28-12-2026",
+    "weekly": "28-Dec to 01-Jan-2027",
+    "monthly": "December 2026"
   },
   "daily": {
     "for": "28-12-2026",
@@ -166,6 +168,52 @@
           "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AJIOFIN"
         }
       ]
+    },
+    "min_score_inside": 6,
+    "min_score_narrow": 7
+  },
+  "weekly": {
+    "for": "28-Dec to 01-Jan-2027",
+    "inside_cpr": {
+      "bullish": [],
+      "bearish": []
+    },
+    "narrow_cpr": {
+      "bullish": [],
+      "bearish": []
+    },
+    "min_score_inside": 6,
+    "min_score_narrow": 7
+  },
+  "monthly": {
+    "for": "December 2026",
+    "inside_cpr": {
+      "bullish": [
+        {
+          "sym": "ZYDUSLIFE",
+          "setup": "BULLISH",
+          "score": 6,
+          "width_pct": 2.669,
+          "atr_ratio": null,
+          "pool": "inside",
+          "f1": 1,
+          "f1_note": "Inside (2.669%)",
+          "f2": 1,
+          "f2_note": "limited ATR data",
+          "f3": 2,
+          "f3_note": "R1 gap 117.0 | S1 gap -127.8",
+          "f4": 0,
+          "f4_note": "Daily spread 11.960%",
+          "f5": 2,
+          "f5_note": "Weekly perfect bull + above mid 1160",
+          "tv_link": "https://www.tradingview.com/chart/?symbol=NSE%3AZYDUSLIFE"
+        }
+      ],
+      "bearish": []
+    },
+    "narrow_cpr": {
+      "bullish": [],
+      "bearish": []
     },
     "min_score_inside": 6,
     "min_score_narrow": 7
